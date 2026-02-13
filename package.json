@@ -1,0 +1,16 @@
+{
+  "name": "luxury-finds",
+  "version": "1.0.0",
+  "description": "Curated database of underpriced luxury items",
+  "type": "module",
+  "main": "scanner.js",
+  "bin": {
+    "luxury-scan": "./scanner.js"
+  },
+  "scripts": {
+    "scan": "node scanner.js"
+  },
+  "keywords": ["luxury", "resale", "arbitrage", "hermès", "chanel"],
+  "author": "Natalie (github.com/maybenat)",
+  "license": "MIT"
+}
