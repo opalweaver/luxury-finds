@@ -1,0 +1,23 @@
+{
+  "date": "2026-02-13",
+  "finds": [
+    {
+      "title": "Example find - will be populated by scraper",
+      "brand": "Hermès",
+      "style": "Birkin 25",
+      "color": "Noir",
+      "leather": "Togo",
+      "hardware": "Palladium",
+      "condition": "Excellent",
+      "price": 18500,
+      "marketValue": 25000,
+      "spread": 6500,
+      "spreadPct": 26,
+      "platform": "The RealReal",
+      "url": "https://example.com",
+      "scrapedAt": "2026-02-13T10:00:00Z",
+      "tags": ["underpriced", "high_margin"],
+      "notes": "Starter example - real finds coming soon"
+    }
+  ]
+}
